@@ -1,0 +1,6 @@
+{
+  "name": "DeobfBot Studio",
+  "description": "WeAreDevs and Prometheus Lua deobfuscation workbench with live Discord bot gateway connection and slash commands.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
